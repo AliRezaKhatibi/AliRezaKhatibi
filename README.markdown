@@ -18,7 +18,7 @@
 
 I'm **AliReza Khatibi**, a mathematics and data science researcher working at the intersection of mathematical machine learning, scientific computing and applied AI. I turn mathematical concepts into practical, reproducible implementations and educational notebooks.
 
-- **Research:** spectral clustering, graph Laplacians, numerical linear algebra and learning algorithms.
+- **Research:**  numerical linear algebra and learning algorithms.
 - **Applied AI:** model evaluation, computer vision, research software and data analysis.
 - **Open science:** reproducible experiments, clear explanations, validation and transparent reporting.
 
