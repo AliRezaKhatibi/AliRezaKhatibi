@@ -1,7 +1,7 @@
 <!-- Active GitHub profile README. Keep the RECENT_REPOS and ALL_REPOS marker pairs for the existing scheduled refresh. -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="AliReza Khatibi — mathematical machine learning, data science and applied AI"/>
+  <img src="assets/profile-banner.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=Followers&labelColor=103E35&color=D9B778&logoColor=F5F0E6"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -16,9 +16,9 @@
 
 ## About me
 
-I'm **AliReza Khatibi**, a mathematics and data science researcher working at the intersection of mathematical machine learning, scientific computing and applied AI. I turn mathematical concepts into practical, reproducible implementations and educational notebooks.
+I'm **AliReza Khatibi**, a mathematics and data science researcher focused on deep learning, machine learning and applied AI. I develop and evaluate learning models, build research software, and share reproducible implementations and educational notebooks.
 
-- **Research:**  numerical linear algebra and learning algorithms.
+- **Research:** deep learning architectures, machine learning algorithms, optimization and model evaluation.
 - **Applied AI:** model evaluation, computer vision, research software and data analysis.
 - **Open science:** reproducible experiments, clear explanations, validation and transparent reporting.
 
@@ -39,14 +39,14 @@ Select a card to explore its repository.
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/jade-project-deepforge.svg" alt="DeepForge — Research toolkit; Dataset checks · training diagnostics" width="100%"/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/graph-mining-pipeline"><img src="assets/jade-project-graph.svg" alt="Graph Mining Pipeline — Graph analytics; Communities · graph features" width="100%"/></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/jade-project-optimization.svg" alt="Gradient Descent — Optimization algorithms; GD · Momentum · Adam" width="100%"/></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/jade-project-neural.svg" alt="Neural Networks — From Scratch; Core learning concepts · notebooks" width="100%"/></a></td>
     <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/jade-project-functions.svg" alt="Mathematical Functions — in Neural Networks; Activations · losses · optimization" width="100%"/></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/transition-probability-matrix"><img src="assets/jade-project-markov.svg" alt="Transition Matrices — Markov chains; Random walks · stationarity" width="100%"/></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/titanic-survival-prediction"><img src="assets/jade-project-titanic.svg" alt="Titanic Survival Prediction — Applied machine learning; Classification · feature engineering" width="100%"/></a></td>
     <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Regression-Models"><img src="assets/jade-project-regression.svg" alt="Regression Models — Statistical learning; Linear · polynomial · regularized" width="100%"/></a></td>
   </tr>
   <tr>
@@ -67,8 +67,8 @@ The goal is to produce evidence that is not only numerically convincing but also
 
 | Research area | Selected topics |
 | :-- | :-- |
-| Graph theory & numerical methods | Spectral clustering, graph Laplacians, eigenvectors, Markov chains |
-| Learning & optimization | Neural networks, loss functions, gradient-based methods, model evaluation |
+| Deep learning | Neural architectures, transfer learning, computer vision, training and inference |
+| Machine learning & optimization | Supervised learning, feature engineering, loss functions, gradient-based methods |
 | Data science & applications | Statistical learning, exploratory data analysis, image classification |
 | Research engineering | Experiment tracking, diagnostics, reusable tools, scientific documentation |
 
@@ -151,7 +151,7 @@ _Based on the latest public repository push timestamps; updated automatically._
 
 ## Collaborate
 
-If you are interested in mathematical machine learning, reproducible AI research, graph algorithms or educational projects, feel free to explore the repositories and share constructive feedback.
+If you are interested in deep learning, machine learning, reproducible AI research or educational projects, feel free to explore the repositories and share constructive feedback.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-D9B778?style=for-the-badge&logo=linkedin&logoColor=F5F0E6&labelColor=103E35"/></a>
