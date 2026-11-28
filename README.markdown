@@ -104,11 +104,11 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-28` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
+- **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-11-28` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 - **[transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix)** · `2026-11-28` · Obtaining the transition probability matrix of a Markov chain
 - **[p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025)** · `2026-11-28` · use neural network for make a model with use tensorflow
-- **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-28` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline)** · `2026-11-27` · A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results.
-- **[networkx](https://github.com/AliRezaKhatibi/networkx)** · `2026-11-27` · Network Analysis in Python
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
@@ -120,17 +120,18 @@ _Based on the latest public repository push timestamps; updated automatically._
 <sub>Latest repository push: 2026-11-28 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
-| :-- | :-- | :-- | :-- |
+|:--|:--|:--|:--|
+| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-28 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-28 |
+| [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Jupyter Notebook | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-11-28 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-11-28 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | Jupyter Notebook | use neural network for make a model with use tensorflow | 2026-11-28 |
-| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-28 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-11-27 |
 | [networkx (fork)](https://github.com/AliRezaKhatibi/networkx) | — | Network Analysis in Python | 2026-11-27 |
 | [Clustering](https://github.com/AliRezaKhatibi/Clustering) | HTML | Using Kmeans and Kneighbors algorithm for clustering Iris and Mall data | 2026-11-27 |
 | [Neural-networks-from-scratch](https://github.com/AliRezaKhatibi/Neural-networks-from-scratch) | Jupyter Notebook | 🧠 Neural Networks from Scratch: A hands-on guide to understanding & implementing neural networks. Covers basics to advanced topics with Jupyter Notebooks. Perfect for learners & practitioners! 🚀 | 2026-11-27 |
 | [Digital-image-processing](https://github.com/AliRezaKhatibi/Digital-image-processing) | Jupyter Notebook | Digital image processing is a branch of digital signal processing that tries to use and apply image processing computer algorithms in digital images. | 2026-11-27 |
 | [Mathematical-Functions-in-Neural-Networks](https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks) | Jupyter Notebook | The primary objective of this paper is to explore and analyze the essential mathematical functions and equations that underpin neural networks | 2026-11-27 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-27 |
 | [scikit-learn (fork)](https://github.com/AliRezaKhatibi/scikit-learn) | — | scikit-learn: machine learning in Python | 2026-11-27 |
 | [scipy (fork)](https://github.com/AliRezaKhatibi/scipy) | — | SciPy library main repository | 2026-11-27 |
 | [aerial-human-detection](https://github.com/AliRezaKhatibi/aerial-human-detection) | Jupyter Notebook | Real-time human detection in aerial imagery using deep learning | 2026-09-09 |
@@ -140,7 +141,6 @@ _Based on the latest public repository push timestamps; updated automatically._
 | [15-Class-CNN-Classifier](https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier) | Jupyter Notebook | 📌 **15-Class Image Classifier** using EfficientNetB0 & TensorFlow/Keras A transfer learning model for multi-class image classification with data preprocessing, visualization & evaluation. 🔧 **Tech Stack**: - EfficientNetB0 (pretrained) - TensorFlow / Keras #ComputerVision #DeepLearning #TransferLearning | 2025-10-10 |
 | [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2025-04-29 |
 | [Correlation-Matrix](https://github.com/AliRezaKhatibi/Correlation-Matrix) | Jupyter Notebook | Analysis of the Determinant of the Correlation Matrix | 2025-03-02 |
-| [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Jupyter Notebook | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2025-02-23 |
 | [lightweight-human-pose-estimation.pytorch (fork)](https://github.com/AliRezaKhatibi/lightweight-human-pose-estimation.pytorch) | — | Fast and accurate human pose estimation in PyTorch. Contains implementation of "Real-time 2D Multi-Person Pose Estimation on CPU: Lightweight OpenPose" paper. | 2024-04-30 |
 
 [Open full GitHub directory ↗](https://github.com/AliRezaKhatibi?tab=repositories)
