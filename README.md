@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/profile-banner.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/></p>
+<p align="center"><img src="assets/profile-banner-dl-v2.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/></p>
 
 # AliReza Khatibi
 

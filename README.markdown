@@ -1,7 +1,7 @@
 <!-- Active GitHub profile README. Keep the RECENT_REPOS and ALL_REPOS marker pairs for the existing scheduled refresh. -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
+  <img src="assets/profile-banner-dl-v2.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=Followers&labelColor=103E35&color=D9B778&logoColor=F5F0E6"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
