@@ -104,8 +104,8 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-11-29` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 - **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-28` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
-- **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-11-28` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 - **[transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix)** · `2026-11-28` · Obtaining the transition probability matrix of a Markov chain
 - **[p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025)** · `2026-11-28` · use neural network for make a model with use tensorflow
 - **[graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline)** · `2026-11-27` · A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results.
@@ -117,13 +117,13 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 21 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-11-28 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-11-29 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-28 |
+| [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Python | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-11-29 |
 | [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-28 |
-| [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Jupyter Notebook | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-11-28 |
+| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-28 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-11-28 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | Jupyter Notebook | use neural network for make a model with use tensorflow | 2026-11-28 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-11-27 |
