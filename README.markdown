@@ -99,7 +99,8 @@ The goal is to produce evidence that is not only numerically convincing but also
 
 <!-- VERIFIED_STATS:START -->
 <p align="center"><b>Verified public activity · 2026-11-30 (UTC)</b><br/>
-<b>18</b> stars on owned non-fork public repositories · <b>34</b> public pull requests · <b>3</b> public issues · <b>21</b> public repositories (including forks)</p>
+<b>18</b> stars on owned non-fork public repositories · <b>34</b> public pull requests · <b>3</b> public issues · <b>21</b> public repositories (including forks)
+<br/><b>319</b> commit contributions · <b>12</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
@@ -109,11 +110,11 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models)** · `2026-11-30` · Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets.
+- **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-29` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-11-29` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
-- **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-28` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix)** · `2026-11-28` · Obtaining the transition probability matrix of a Markov chain
 - **[p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025)** · `2026-11-28` · use neural network for make a model with use tensorflow
-- **[graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline)** · `2026-11-27` · A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results.
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
@@ -122,13 +123,14 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 21 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-11-29 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-11-30 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-30 |
+| [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-11-30 |
+| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-29 |
 | [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Python | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-11-29 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-28 |
-| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-28 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-11-28 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | Jupyter Notebook | use neural network for make a model with use tensorflow | 2026-11-28 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-11-27 |
@@ -144,7 +146,6 @@ _Based on the latest public repository push timestamps; updated automatically._
 | [GREEN-Pro](https://github.com/AliRezaKhatibi/GREEN-Pro) | Python | A professional desktop application for CSV data health analysis, cleaning, visualization, comparison, and reporting. | 2025-12-25 |
 | [titanic-survival-prediction](https://github.com/AliRezaKhatibi/titanic-survival-prediction) | Jupyter Notebook | 🏆 Kaggle Titanic ML Pipeline | 2025-10-30 |
 | [15-Class-CNN-Classifier](https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier) | Jupyter Notebook | 📌 **15-Class Image Classifier** using EfficientNetB0 & TensorFlow/Keras A transfer learning model for multi-class image classification with data preprocessing, visualization & evaluation. 🔧 **Tech Stack**: - EfficientNetB0 (pretrained) - TensorFlow / Keras #ComputerVision #DeepLearning #TransferLearning | 2025-10-10 |
-| [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2025-04-29 |
 | [Correlation-Matrix](https://github.com/AliRezaKhatibi/Correlation-Matrix) | Jupyter Notebook | Analysis of the Determinant of the Correlation Matrix | 2025-03-02 |
 | [lightweight-human-pose-estimation.pytorch (fork)](https://github.com/AliRezaKhatibi/lightweight-human-pose-estimation.pytorch) | — | Fast and accurate human pose estimation in PyTorch. Contains implementation of "Real-time 2D Multi-Person Pose Estimation on CPU: Lightweight OpenPose" paper. | 2024-04-30 |
 
