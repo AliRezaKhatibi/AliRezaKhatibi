@@ -90,14 +90,19 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261130"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
 </div>
 
-<sub>Live statistics are supplied by third-party widgets; availability may vary. Language charts reflect repository content, not proficiency. The official GitHub profile has the authoritative activity and achievements.</sub>
+<!-- VERIFIED_STATS:START -->
+<p align="center"><b>Verified public activity · 2026-11-30 (UTC)</b><br/>
+<b>18</b> stars on owned non-fork public repositories · <b>34</b> public pull requests · <b>3</b> public issues · <b>21</b> public repositories (including forks)</p>
+<!-- VERIFIED_STATS:END -->
+
+<sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
 
 ## Recently updated repositories
 

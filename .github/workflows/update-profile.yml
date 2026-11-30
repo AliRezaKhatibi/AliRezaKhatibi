@@ -2,6 +2,9 @@ name: Refresh GitHub Profile README
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update_profile_stats.py', '.github/workflows/update-profile.yml']
   schedule:
     - cron: "23 3 * * *"  # Daily, UTC; actual GitHub schedule may be delayed.
 
@@ -33,6 +36,13 @@ jobs:
           PROFILE_README_PATH: README.markdown
         run: python scripts/update_readme.py
 
+      - name: Refresh verified public activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: AliRezaKhatibi
+          PROFILE_README_PATH: README.markdown
+        run: python scripts/update_profile_stats.py
+
       - name: Commit updates (if any)
         run: |
           if git diff --quiet -- README.markdown; then
@@ -42,5 +52,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.markdown
-          git commit -m "docs: refresh public repositories [skip ci]"
+          git commit -m "docs: refresh public profile data [skip ci]"
           git push
