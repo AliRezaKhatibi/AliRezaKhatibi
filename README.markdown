@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261130"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261201"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -98,9 +98,9 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-11-30 (UTC)</b><br/>
-<b>21</b> stars on owned non-fork public repositories · <b>34</b> public pull requests · <b>3</b> public issues · <b>23</b> public repositories (including forks)
-<br/><b>330</b> commit contributions · <b>14</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<p align="center"><b>Verified public activity · 2026-12-01 (UTC)</b><br/>
+<b>22</b> stars on owned non-fork public repositories · <b>37</b> public pull requests · <b>3</b> public issues · <b>23</b> public repositories (including forks)
+<br/><b>436</b> commit contributions · <b>15</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
@@ -110,11 +110,11 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix)** · `2026-12-01` · Obtaining the transition probability matrix of a Markov chain
+- **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-01` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
 - **[Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases)** · `2026-11-30` · Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private.
-- **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-11-30` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
 - **[Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models)** · `2026-11-30` · Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets.
 - **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-11-29` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
-- **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-11-29` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
@@ -123,17 +123,17 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 23 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-11-30 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-01 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | — | Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private. | 2026-11-30 |
-| [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | Jupyter Notebook | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-11-30 |
-| [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-11-30 |
+| [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-12-01 |
+| [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | Jupyter Notebook | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-01 |
 | [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-11-30 |
+| [Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | — | Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private. | 2026-11-30 |
+| [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-11-30 |
 | [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-11-29 |
 | [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Python | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-11-29 |
-| [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-11-28 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | Jupyter Notebook | use neural network for make a model with use tensorflow | 2026-11-28 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-11-27 |
 | [networkx (fork)](https://github.com/AliRezaKhatibi/networkx) | — | Network Analysis in Python | 2026-11-27 |
