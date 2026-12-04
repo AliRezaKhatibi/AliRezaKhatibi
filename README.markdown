@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261203"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261204"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -98,7 +98,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-03 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-04 (UTC)</b><br/>
 <b>23</b> stars on owned non-fork public repositories · <b>39</b> public pull requests · <b>3</b> public issues · <b>23</b> public repositories (including forks)
 <br/><b>496</b> commit contributions · <b>15</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
@@ -110,7 +110,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
-- **[Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases)** · `2026-12-02` · Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private.
+- **[Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases)** · `2026-12-03` · Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private.
 - **[GREEN-Pro](https://github.com/AliRezaKhatibi/GREEN-Pro)** · `2026-12-02` · A professional desktop application for CSV data health analysis, cleaning, visualization, comparison, and reporting.
 - **[graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline)** · `2026-12-02` · A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results.
 - **[transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix)** · `2026-12-01` · Obtaining the transition probability matrix of a Markov chain
@@ -123,14 +123,14 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 23 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-02 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-03 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | — | Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private. | 2026-12-02 |
+| [Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | — | Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private. | 2026-12-03 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-03 |
 | [GREEN-Pro](https://github.com/AliRezaKhatibi/GREEN-Pro) | Python | A professional desktop application for CSV data health analysis, cleaning, visualization, comparison, and reporting. | 2026-12-02 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-12-02 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-01 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Jupyter Notebook | Obtaining the transition probability matrix of a Markov chain | 2026-12-01 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | Jupyter Notebook | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-01 |
 | [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-11-30 |
