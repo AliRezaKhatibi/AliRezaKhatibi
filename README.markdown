@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261205"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261206"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -98,7 +98,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-05 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-06 (UTC)</b><br/>
 <b>26</b> stars on owned non-fork public repositories · <b>52</b> public pull requests · <b>3</b> public issues · <b>24</b> public repositories (including forks)
 <br/><b>537</b> commit contributions · <b>18</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
@@ -127,6 +127,7 @@ _Based on the latest public repository push timestamps; updated automatically._
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-05 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | HTML | use neural network for make a model with use tensorflow | 2026-12-05 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Python | Obtaining the transition probability matrix of a Markov chain | 2026-12-05 |
 | [Correlation-Matrix](https://github.com/AliRezaKhatibi/Correlation-Matrix) | Jupyter Notebook | Analysis of the Determinant of the Correlation Matrix | 2026-12-05 |
@@ -134,7 +135,6 @@ _Based on the latest public repository push timestamps; updated automatically._
 | [DataScienceAtlas](https://github.com/AliRezaKhatibi/DataScienceAtlas) | Python | An illustrated open encyclopedia of data science: mathematics, statistics, machine learning, visualization, and rigorous scientific practice. Built by XVARNA. | 2026-12-04 |
 | [Clustering](https://github.com/AliRezaKhatibi/Clustering) | HTML | Using Kmeans and Kneighbors algorithm for clustering Iris and Mall data | 2026-12-04 |
 | [Motion-Arena-Releases](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | — | Official Motion Arena download hub — camera-powered Android exergaming by XVARNA. Public information and release announcements; source code remains private. | 2026-12-04 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-04 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-12-02 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | Jupyter Notebook | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-01 |
 | [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-11-30 |
