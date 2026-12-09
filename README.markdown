@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261208"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261209"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -98,9 +98,9 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-08 (UTC)</b><br/>
-<b>26</b> stars on owned non-fork public repositories · <b>115</b> public pull requests · <b>3</b> public issues · <b>25</b> public repositories (including forks)
-<br/><b>619</b> commit contributions · <b>20</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<p align="center"><b>Verified public activity · 2026-12-09 (UTC)</b><br/>
+<b>37</b> stars on owned non-fork public repositories · <b>117</b> public pull requests · <b>3</b> public issues · <b>26</b> public repositories (including forks)
+<br/><b>646</b> commit contributions · <b>21</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
@@ -110,23 +110,26 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute)** · `2026-12-09` · Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments.
+- **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-12-09` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[openai-agents-python](https://github.com/AliRezaKhatibi/openai-agents-python)** · `2026-12-07` · A lightweight, powerful framework for multi-agent workflows
 - **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-12-07` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 - **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-07` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
-- **[DataScienceAtlas](https://github.com/AliRezaKhatibi/DataScienceAtlas)** · `2026-12-07` · An illustrated open encyclopedia of data science: mathematics, statistics, machine learning, visualization, and rigorous scientific practice. Built by XVARNA.
-- **[Mathematical-Functions-in-Neural-Networks](https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks)** · `2026-12-07` · The primary objective of this paper is to explore and analyze the essential mathematical functions and equations that underpin neural networks
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
 
 <!-- ALL_REPOS:START -->
 <details>
-<summary><b>View all 25 public repositories</b> (including forks and archived projects)</summary>
+<summary><b>View all 26 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-07 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-09 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
+| [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Python | Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments. | 2026-12-09 |
+| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-12-09 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-08 |
 | [openai-agents-python (fork)](https://github.com/AliRezaKhatibi/openai-agents-python) | — | A lightweight, powerful framework for multi-agent workflows | 2026-12-07 |
 | [Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms) | Python | Investigating the performance of gradient descent algorithms in reaching the minimum of a function | 2026-12-07 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-07 |
@@ -140,9 +143,7 @@ _Based on the latest public repository push timestamps; updated automatically._
 | [Digital-image-processing](https://github.com/AliRezaKhatibi/Digital-image-processing) | Jupyter Notebook | Digital image processing is a branch of digital signal processing that tries to use and apply image processing computer algorithms in digital images. | 2026-12-07 |
 | [Correlation-Matrix](https://github.com/AliRezaKhatibi/Correlation-Matrix) | Jupyter Notebook | Analysis of the Determinant of the Correlation Matrix | 2026-12-07 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | HTML | use neural network for make a model with use tensorflow | 2026-12-07 |
-| [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-12-07 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Python | Obtaining the transition probability matrix of a Markov chain | 2026-12-07 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-07 |
 | [aerial-human-detection](https://github.com/AliRezaKhatibi/aerial-human-detection) | Jupyter Notebook | Real-time human detection in aerial imagery using deep learning | 2026-12-07 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-12-07 |
 | [Clustering](https://github.com/AliRezaKhatibi/Clustering) | HTML | Using Kmeans and Kneighbors algorithm for clustering Iris and Mall data | 2026-12-07 |
