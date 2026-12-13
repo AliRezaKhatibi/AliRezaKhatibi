@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261212"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261213"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
@@ -98,9 +98,9 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-12 (UTC)</b><br/>
-<b>38</b> stars on owned non-fork public repositories · <b>127</b> public pull requests · <b>3</b> public issues · <b>26</b> public repositories (including forks)
-<br/><b>676</b> commit contributions · <b>21</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<p align="center"><b>Verified public activity · 2026-12-13 (UTC)</b><br/>
+<b>20</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>3</b> public issues · <b>25</b> public repositories (including forks)
+<br/><b>568</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
@@ -110,7 +110,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
-- **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-10` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
+- **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-13` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
 - **[DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute)** · `2026-12-09` · Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments.
 - **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-12-09` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[openai-agents-python](https://github.com/AliRezaKhatibi/openai-agents-python)** · `2026-12-07` · A lightweight, powerful framework for multi-agent workflows
@@ -121,14 +121,14 @@ _Based on the latest public repository push timestamps; updated automatically._
 
 <!-- ALL_REPOS:START -->
 <details>
-<summary><b>View all 26 public repositories</b> (including forks and archived projects)</summary>
+<summary><b>View all 25 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-11 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-13 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-11 |
-| [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-10 |
+| [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-13 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-12 |
 | [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Python | Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments. | 2026-12-09 |
 | [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-12-09 |
 | [openai-agents-python (fork)](https://github.com/AliRezaKhatibi/openai-agents-python) | — | A lightweight, powerful framework for multi-agent workflows | 2026-12-07 |
@@ -144,11 +144,10 @@ _Based on the latest public repository push timestamps; updated automatically._
 | [Correlation-Matrix](https://github.com/AliRezaKhatibi/Correlation-Matrix) | Jupyter Notebook | Analysis of the Determinant of the Correlation Matrix | 2026-12-07 |
 | [p_1_2025](https://github.com/AliRezaKhatibi/p_1_2025) | HTML | use neural network for make a model with use tensorflow | 2026-12-07 |
 | [transition-probability-matrix](https://github.com/AliRezaKhatibi/transition-probability-matrix) | Python | Obtaining the transition probability matrix of a Markov chain | 2026-12-07 |
-| [aerial-human-detection](https://github.com/AliRezaKhatibi/aerial-human-detection) | Jupyter Notebook | Real-time human detection in aerial imagery using deep learning | 2026-12-07 |
 | [graph-mining-pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) | HTML | A full-stack graph mining pipeline: data ingestion → preprocessing → feature extraction → community detection & node embedding → evaluation → interactive visualization. Built with NetworkX, PyG, Node2Vec, Louvain, and Streamlit. Includes Jupyter notebooks, unit tests, CI, and reproducible results. | 2026-12-07 |
 | [Clustering](https://github.com/AliRezaKhatibi/Clustering) | HTML | Using Kmeans and Kneighbors algorithm for clustering Iris and Mall data | 2026-12-07 |
 | [Regression-Models](https://github.com/AliRezaKhatibi/Regression-Models) | Jupyter Notebook | Notebooks covering various regression techniques (linear, logistic, polynomial, etc.) with examples and datasets. | 2026-12-07 |
-| [real-time-aerial-human-detection-tracking](https://github.com/AliRezaKhatibi/real-time-aerial-human-detection-tracking) | Jupyter Notebook | A deep learning and computer vision framework for real-time aerial human detection, multi-object tracking, and optimized inference. | 2026-12-07 |
+| [udlbook (fork)](https://github.com/AliRezaKhatibi/udlbook) | — | Understanding Deep Learning - Simon J.D. Prince | 2026-12-02 |
 | [networkx (fork)](https://github.com/AliRezaKhatibi/networkx) | — | Network Analysis in Python | 2026-11-27 |
 | [scikit-learn (fork)](https://github.com/AliRezaKhatibi/scikit-learn) | — | scikit-learn: machine learning in Python | 2026-11-27 |
 | [scipy (fork)](https://github.com/AliRezaKhatibi/scipy) | — | SciPy library main repository | 2026-11-27 |
