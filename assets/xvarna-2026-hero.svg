@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc"><title id="title">AliReza Khatibi | XVARNA</title><desc id="desc">Academic research identity in black crimson and gold</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B070B"/><stop offset=".52" stop-color="#180B11"/><stop offset="1" stop-color="#3C0D18"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#F54A3C"/><stop offset=".52" stop-color="#B32630"/><stop offset="1" stop-color="#670D1B"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#FFF1C7"/><stop offset=".24" stop-color="#FFCD76"/><stop offset=".55" stop-color="#D79131"/><stop offset=".8" stop-color="#F9C567"/><stop offset="1" stop-color="#98501B"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFDA80"/><stop offset=".62" stop-color="#FAA83D"/><stop offset="1" stop-color="#B32921"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E8AE63" stroke-opacity=".065" fill="none"/></pattern>
+</defs><rect width="1200" height="380" rx="18" fill="url(#bg)"/><rect width="1200" height="380" rx="18" fill="url(#grid)"/><rect x="3" y="3" width="1194" height="374" rx="16" stroke="#A44845" stroke-width="2" fill="none"/>
+<path d="M26 61H710M26 318H710" stroke="#B73A39" stroke-width="3"/><path d="M47 61h144M47 318h144" stroke="#EEC06E" stroke-width="4"/>
+<g opacity=".13" fill="none" stroke="#F0B55C" stroke-width="2"><path d="M48 300L380 76 626 295M55 127l600 137M340 31v321"/><circle cx="380" cy="76" r="15"/><circle cx="626" cy="295" r="10"/></g>
+<circle cx="966" cy="166" r="150" fill="url(#sun)"/><circle cx="966" cy="166" r="161" fill="none" stroke="#FFC56C" stroke-width="2.4" stroke-dasharray="105 10 5 10"/>
+<path d="M761 280l43-64 39 30 55-84 29 32 41-53 53 53 49-36 110 110v63H761Z" fill="#681019" opacity=".8"/>
+<path d="M760 298l53-53 44 17 74-66 37 31 76-61 54 90 82-33v86H760Z" fill="#1C0910"/>
+<g stroke="#F0B658" stroke-width="2" fill="none" opacity=".75"><path d="M809 210l58-65 99 30 61-71 72 44"/><circle cx="809" cy="210" r="5" fill="#F4C36C"/><circle cx="867" cy="145" r="6" fill="#E44238"/><circle cx="966" cy="175" r="6" fill="#FFD47C"/><circle cx="1027" cy="104" r="6" fill="#E44238"/></g>
+<text x="54" y="104" fill="#FFD581" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">MATHEMATICS  /  DATA SCIENCE  /  ARTIFICIAL INTELLIGENCE</text>
+<text x="49" y="185" fill="#FFF2DE" font-family="Georgia,serif" font-size="68" font-weight="700">AliReza Khatibi</text>
+<text x="54" y="231" fill="#F3C492" font-family="Arial,sans-serif" font-size="26">Researching models. Engineering evidence.</text>
+<text x="54" y="279" fill="#E4BBA8" font-family="Arial,sans-serif" font-size="18">Deep Learning   ·   Computer Vision   ·   Reproducible AI</text>
+<text x="54" y="350" fill="#F4BC62" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">XVARNA  /  RESEARCH  ·  ENGINEERING  ·  EDUCATION</text>
+<rect x="793" y="291" width="354" height="61" rx="8" fill="#10080D" stroke="#F2B861" stroke-width="2"/>
+<text x="970" y="338" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-weight="900" font-size="57" textLength="317" lengthAdjust="spacingAndGlyphs">XVARNA</text>
+</svg>

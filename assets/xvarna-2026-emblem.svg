@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc"><title id="title">XVARNA - Crimson Outlaw Research</title><desc id="desc">Antique gold lettering, crimson frontier sun and black cowboy hat</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B070B"/><stop offset=".52" stop-color="#180B11"/><stop offset="1" stop-color="#3C0D18"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#F54A3C"/><stop offset=".52" stop-color="#B32630"/><stop offset="1" stop-color="#670D1B"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#FFF1C7"/><stop offset=".24" stop-color="#FFCD76"/><stop offset=".55" stop-color="#D79131"/><stop offset=".8" stop-color="#F9C567"/><stop offset="1" stop-color="#98501B"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFDA80"/><stop offset=".62" stop-color="#FAA83D"/><stop offset="1" stop-color="#B32921"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E8AE63" stroke-opacity=".065" fill="none"/></pattern>
+</defs><rect width="1200" height="430" rx="18" fill="url(#bg)"/><rect width="1200" height="430" rx="18" fill="url(#grid)"/><rect x="3" y="3" width="1194" height="424" rx="16" stroke="#A44845" stroke-width="2" fill="none"/>
+<path d="M34 33H1166M34 397H1166" stroke="#B3373B" stroke-width="2"/>
+<circle cx="600" cy="156" r="128" fill="url(#sun)"/><circle cx="600" cy="156" r="140" fill="none" stroke="#F2B858" stroke-width="2" stroke-dasharray="125 10 5 10" opacity=".7"/>
+<path d="M412 240l49-61 24 20 52-55 28 31 53-44 39 39 51-38 78 82v29Z" fill="#75111D"/>
+<path d="M514 166q14-46 36-96 52-29 102 3l28 94-16 21q-76 21-140-2Z" fill="#10080C" stroke="#F0B95B" stroke-width="3.5"/>
+<path d="M467 184q136 39 266 0-35 47-143 43-97-2-123-43Z" fill="#080608" stroke="#FFD37A" stroke-width="4"/>
+<path d="M525 161q69 24 150 1" stroke="#BD2C32" stroke-width="10" fill="none"/><path d="M534 160q69 18 130 0" stroke="#F4B868" stroke-width="2" fill="none" stroke-dasharray="10 7"/>
+<path d="M75 310q165-68 347-13t368-1 343-2" stroke="url(#red)" stroke-width="20" fill="none" opacity=".8"/>
+<text x="602" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="157" font-weight="900" textLength="1045" lengthAdjust="spacingAndGlyphs" fill="#070506" stroke="#070506" stroke-width="14" paint-order="stroke">XVARNA</text>
+<text x="600" y="315" text-anchor="middle" font-family="Georgia,serif" font-size="157" font-weight="900" textLength="1045" lengthAdjust="spacingAndGlyphs" fill="url(#gold)" stroke="#79171B" stroke-width="2.5" paint-order="stroke">XVARNA</text>
+<path d="M278 354H503M697 354H921" stroke="#F2B761" stroke-width="2"/><path d="M600 338l7 12 14 2-10 10 2 14-13-7-13 7 3-14-10-10 14-2Z" fill="#FFCD78"/>
+<text x="600" y="404" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4.3" fill="#F8CA87">RESEARCH  ·  ENGINEERING  ·  EDUCATION</text>
+</svg>

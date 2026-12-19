@@ -1,100 +1,90 @@
-<!-- Main XVARNA profile README. Preserve RECENT_REPOS, ALL_REPOS and VERIFIED_STATS markers for the scheduled refresh. -->
+<!-- XVARNA profile 2026 redesign. Keep automatic VERIFIED_STATS, RECENT_REPOS, ALL_REPOS markers. Preserve legacy logos in assets/. -->
 
 <div align="center">
-  <img src="assets/profile-banner-western.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
+  <img src="assets/xvarna-2026-hero.svg" width="100%" alt="AliReza Khatibi — Deep Learning, Data Science and XVARNA"/>
   <br/><br/>
-  <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=Followers&labelColor=73111C&color=F1B647&logoColor=FFF0D7"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
-  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-F1B647?style=for-the-badge&logo=linkedin&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=220C11&color=F0B85A&logoColor=FFE0AA"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-A82430?style=for-the-badge&logo=github&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="Achievements" src="https://img.shields.io/badge/ACHIEVEMENTS-A82430?style=for-the-badge&logo=github&logoColor=FFE0AA&labelColor=220C11"/></a>
   <br/>
-  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Website Research studio" src="https://img.shields.io/badge/Website-Research%20studio-F1B647?style=for-the-badge&logo=googlechrome&logoColor=FFF0D7&labelColor=73111C"/></a>
-  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-F1B647?style=for-the-badge&logo=gmail&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-A82430?style=for-the-badge&logo=linkedin&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/CONTACT-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
 </div>
-
----
 
 ## About me
 
-I'm **AliReza Khatibi**, a mathematics and data science researcher focused on deep learning, machine learning and applied AI. I develop and evaluate learning models, build research software, and share reproducible implementations and educational notebooks.
+I'm **AliReza Khatibi**, a mathematics and data science researcher developing and evaluating deep learning and machine learning approaches with a focus on **computer vision, mathematical modeling, optimization and reproducible AI**.
 
-- **Research:** deep learning architectures, machine learning algorithms, optimization and model evaluation.
-- **Applied AI:** model evaluation, computer vision, research software and data analysis.
-- **Open science:** reproducible experiments, clear explanations, validation and transparent reporting.
+I connect mathematical ideas to carefully controlled experiments and practical research software. My priorities are rigorous evaluation, transparent reporting, diagnostic analyses and reusable implementations.
+
+<p align="center"><img src="assets/xvarna-2026-focus.svg" width="100%" alt="Mathematical theory, reliable experiments and research engineering"/></p>
 
 ## XVARNA · Research & Innovation
 
 <div align="center">
-  <img src="assets/xvarna-outlaw-emblem.svg" alt="XVARNA western emblem in crimson, black and antique gold" width="70%"/>
+  <img src="assets/xvarna-2026-emblem.svg" width="84%" alt="XVARNA new crimson, gold and black visual identity"/>
   <br/>
   <b>eXcellence in Vision, Artificial Intelligence, Research, Neural Networks &amp; Advancement</b>
   <br/>
   <sub>Research · Engineering · Education</sub>
 </div>
 
+<details>
+<summary><b>Original XVARNA identity · preserved artwork</b></summary>
+
+The original gold-and-blue XVARNA identity remains unchanged. This redesign introduces a complementary research profile theme without deleting the original artwork.
+
+<p align="center"><img src="assets/xvarna-logo.png" width="50%" alt="Original gold-and-blue XVARNA logo"/></p>
+
+[Original logo](assets/xvarna-logo.png) · [Original animated logo](assets/xvarna-logo-animated.webp) · [Original brand banner](assets/xvarna-brand-banner.png)
+
+</details>
+
 ## Featured research & projects
 
-Select a card to explore its repository.
+Select a project to explore its repository.
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/jade-project-deepforge.svg" alt="DeepForge — Research toolkit; Dataset checks · training diagnostics" width="100%"/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/jade-project-optimization.svg" alt="Gradient Descent — Optimization algorithms; GD · Momentum · Adam" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/jade-project-neural.svg" alt="Neural Networks — From Scratch; Core learning concepts · notebooks" width="100%"/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/jade-project-functions.svg" alt="Mathematical Functions — in Neural Networks; Activations · losses · optimization" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/titanic-survival-prediction"><img src="assets/jade-project-titanic.svg" alt="Titanic Survival Prediction — Applied machine learning; Classification · feature engineering" width="100%"/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Regression-Models"><img src="assets/jade-project-regression.svg" alt="Regression Models — Statistical learning; Linear · polynomial · regularized" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/GREEN-Pro"><img src="assets/jade-project-green.svg" alt="GREEN Pro — Data health toolkit; CSV inspection · data workflows" width="100%"/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier"><img src="assets/jade-project-cnn.svg" alt="15-Class CNN Classifier — Computer vision; Image classification · evaluation" width="100%"/></a></td>
-  </tr>
-</table>
+<table><tbody><tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/xvarna-2026-project-deepforge.svg" width="100%" alt="DeepForge - Dataset quality and training diagnostics"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/xvarna-2026-project-optimization.svg" width="100%" alt="Gradient Descent - GD, Momentum, Adam and convergence"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/xvarna-2026-project-neural.svg" width="100%" alt="Neural Networks - Building networks from first principles"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/xvarna-2026-project-functions.svg" width="100%" alt="Mathematical Functions - Activations, losses and gradients"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/titanic-survival-prediction"><img src="assets/xvarna-2026-project-titanic.svg" width="100%" alt="Titanic Prediction - Classification and feature engineering"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Regression-Models"><img src="assets/xvarna-2026-project-regression.svg" width="100%" alt="Regression Models - Linear, polynomial and regularized"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/GREEN-Pro"><img src="assets/xvarna-2026-project-green.svg" width="100%" alt="GREEN Pro - CSV analysis, validation and reporting"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier"><img src="assets/xvarna-2026-project-cnn.svg" width="100%" alt="15-Class CNN Classifier - Image classification and evaluation"/></a></td></tr></tbody></table>
 
-<div align="center">
-  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><b>Explore the complete repository portfolio →</b></a>
-</div>
+<p align="center"><a href="https://github.com/AliRezaKhatibi?tab=repositories"><b>Explore the complete repository portfolio →</b></a></p>
 
 ## Research methodology
 
-<img src="assets/jade-research-workflow.svg" alt="Four stages: inspect data, model and optimize, evaluate, reproduce and document" width="100%"/>
+<p align="center"><img src="assets/xvarna-2026-workflow.svg" width="100%" alt="XVARNA methodology: inspect, model, evaluate and reproduce"/></p>
 
-The goal is to produce evidence that is not only numerically convincing but also reproducible, interpretable and useful.
+A convincing result needs more than a single accuracy metric: examine data provenance and quality, control experimental conditions, evaluate against relevant baselines, report limitations and document the full reproduction path.
 
-| Research area | Selected topics |
+| Research discipline | Selected interests |
 | :-- | :-- |
-| Deep learning | Neural architectures, transfer learning, computer vision, training and inference |
-| Machine learning & optimization | Supervised learning, feature engineering, loss functions, gradient-based methods |
-| Data science & applications | Statistical learning, exploratory data analysis, image classification |
-| Research engineering | Experiment tracking, diagnostics, reusable tools, scientific documentation |
+| **Deep learning** | Network architectures, training dynamics, transfer learning, computer vision and inference |
+| **Machine learning & optimization** | Gradient methods, loss functions, feature engineering, numerical evaluation and ablation studies |
+| **Mathematics & data science** | Mathematical modeling, statistical analysis, spectral methods and interpretable experimentation |
+| **Research engineering** | Experiment tracking, dataset validation, diagnostic software, scientific documentation and reproducibility |
 
 ## Technology stack
 
 <div align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-73111C?style=flat-square&logo=python&logoColor=FFF0D7"/>
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-73111C?style=flat-square&logo=pytorch&logoColor=FFF0D7"/>
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-73111C?style=flat-square&logo=tensorflow&logoColor=FFF0D7"/>
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-73111C?style=flat-square&logo=numpy&logoColor=FFF0D7"/>
-  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-73111C?style=flat-square&logo=scipy&logoColor=FFF0D7"/>
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-73111C?style=flat-square&logo=pandas&logoColor=FFF0D7"/>
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-73111C?style=flat-square&logo=scikitlearn&logoColor=FFF0D7"/>
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-73111C?style=flat-square&logo=jupyter&logoColor=FFF0D7"/>
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-73111C?style=flat-square&logo=opencv&logoColor=FFF0D7"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-73111C?style=flat-square&logo=git&logoColor=FFF0D7"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-8B202A?style=flat-square&logo=python&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-8B202A?style=flat-square&logo=pytorch&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-8B202A?style=flat-square&logo=tensorflow&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-8B202A?style=flat-square&logo=numpy&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="SciPy" src="https://img.shields.io/badge/SciPy-8B202A?style=flat-square&logo=scipy&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-8B202A?style=flat-square&logo=pandas&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-8B202A?style=flat-square&logo=scikitlearn&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-8B202A?style=flat-square&logo=jupyter&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-8B202A?style=flat-square&logo=opencv&logoColor=FFCF79&labelColor=1D0B11"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-8B202A?style=flat-square&logo=git&logoColor=FFCF79&labelColor=1D0B11"/>
 </div>
 
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29&cache_seconds=21600&v=20261219"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29"/></a>
-  <br/><br/>
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261219"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
@@ -103,7 +93,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 <br/><b>569</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
-<sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
+<sub>Public activity values are verified separately. Third-party live GitHub statistics may lag or occasionally fail to render; language distribution reflects repository files rather than skill level.</sub>
 
 ## Recently updated repositories
 
@@ -157,15 +147,13 @@ _Based on the latest public repository push timestamps; updated automatically._
 </details>
 <!-- ALL_REPOS:END -->
 
----
+## Connect & collaborate
 
-## Collaborate
-
-If you are interested in deep learning, machine learning, reproducible AI research or educational projects, feel free to explore the repositories and share constructive feedback.
+Research collaborations, reproducible projects and constructive technical feedback are welcome. Review my public repositories or reach out through the links below.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-F1B647?style=for-the-badge&logo=linkedin&logoColor=FFF0D7&labelColor=73111C"/></a>
-  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-F1B647?style=for-the-badge&logo=gmail&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn connect" src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-A82430?style=for-the-badge&logo=linkedin&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/SEND%20EMAIL-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
   <br/><br/>
-  <sub>Curiosity · Mathematical rigor · Reproducible research</sub>
+  <img src="assets/xvarna-2026-footer.svg" width="100%" alt="XVARNA — Curiosity, Mathematical Rigor, Reproducible Research"/>
 </div>

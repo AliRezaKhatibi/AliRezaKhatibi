@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc"><title id="title">XVARNA - Research Engineering Education</title><desc id="desc">Curiosity mathematical rigor and reproducible research</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B070B"/><stop offset=".52" stop-color="#180B11"/><stop offset="1" stop-color="#3C0D18"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#F54A3C"/><stop offset=".52" stop-color="#B32630"/><stop offset="1" stop-color="#670D1B"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#FFF1C7"/><stop offset=".24" stop-color="#FFCD76"/><stop offset=".55" stop-color="#D79131"/><stop offset=".8" stop-color="#F9C567"/><stop offset="1" stop-color="#98501B"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFDA80"/><stop offset=".62" stop-color="#FAA83D"/><stop offset="1" stop-color="#B32921"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E8AE63" stroke-opacity=".065" fill="none"/></pattern>
+</defs><rect width="1200" height="132" rx="18" fill="url(#bg)"/><rect width="1200" height="132" rx="18" fill="url(#grid)"/><rect x="3" y="3" width="1194" height="126" rx="16" stroke="#A44845" stroke-width="2" fill="none"/>
+<path d="M29 26H424M776 26H1171M29 103H1171" stroke="#9D333C" stroke-width="2"/>
+<path d="M567 23l8 13-8 13-8-13ZM633 23l8 13-8 13-8-13Z" fill="#FFC773"/>
+<text x="600" y="77" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-size="41" letter-spacing="3" font-weight="700">XVARNA</text>
+<text x="600" y="114" text-anchor="middle" fill="#E4BAA7" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">CURIOSITY  ·  MATHEMATICAL RIGOR  ·  REPRODUCIBLE RESEARCH</text>
+</svg>

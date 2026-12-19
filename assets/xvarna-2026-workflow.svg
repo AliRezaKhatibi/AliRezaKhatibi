@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title desc"><title id="title">XVARNA research methodology</title><desc id="desc">Inspect, model, evaluate and reproduce</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B070B"/><stop offset=".52" stop-color="#180B11"/><stop offset="1" stop-color="#3C0D18"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#F54A3C"/><stop offset=".52" stop-color="#B32630"/><stop offset="1" stop-color="#670D1B"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#FFF1C7"/><stop offset=".24" stop-color="#FFCD76"/><stop offset=".55" stop-color="#D79131"/><stop offset=".8" stop-color="#F9C567"/><stop offset="1" stop-color="#98501B"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFDA80"/><stop offset=".62" stop-color="#FAA83D"/><stop offset="1" stop-color="#B32921"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E8AE63" stroke-opacity=".065" fill="none"/></pattern>
+</defs><rect width="1200" height="304" rx="18" fill="url(#bg)"/><rect width="1200" height="304" rx="18" fill="url(#grid)"/><rect x="3" y="3" width="1194" height="298" rx="16" stroke="#A44845" stroke-width="2" fill="none"/>
+<text x="33" y="41" fill="#FFC76E" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3" font-size="18">THE XVARNA RESEARCH METHOD</text>
+<text x="34" y="72" fill="#DFC0AF" font-family="Arial,sans-serif" font-size="18">From a mathematical question to reproducible evidence</text>
+<g transform="translate(21 94)"><rect width="280" height="184" rx="11" fill="#27111A" stroke="#A44444" stroke-width="2"/>
+<g transform="translate(20 30) scale(.73)" fill="none" stroke="#FFCB75" stroke-width="3"><ellipse cx="52" cy="27" rx="37" ry="15"/><path d="M15 27v63c0 20 74 20 74 0V27M15 51q37 28 74 0M15 75q37 28 74 0"/></g>
+<text x="122" y="43" fill="#F6BE66" font-family="Arial,sans-serif" font-size="16" font-weight="700">01 / INSPECT</text>
+<text x="122" y="77" fill="#FFF0D7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Validate data</text>
+<text x="122" y="108" fill="#DBB4A7" font-family="Arial,sans-serif" font-size="15">Quality &amp; leakage</text>
+<path d="M17 160H258" stroke="#8E363C" stroke-width="2"/><text x="18" y="175" fill="#E8A350" font-family="Arial,sans-serif" font-size="14">XVARNA  /  01</text></g>
+<path d="M301 174h15l-6-6m6 6-6 6" stroke="#F4C269" stroke-width="2" fill="none"/><g transform="translate(316 94)"><rect width="280" height="184" rx="11" fill="#27111A" stroke="#A44444" stroke-width="2"/>
+<g transform="translate(20 30) scale(.73)" fill="none" stroke="#FFCB75" stroke-width="3"><g fill="#F9C779"><circle cx="20" cy="29" r="6"/><circle cx="85" cy="29" r="6"/><circle cx="20" cy="58" r="6"/><circle cx="85" cy="58" r="6"/><circle cx="20" cy="87" r="6"/><circle cx="85" cy="87" r="6"/><circle cx="52" cy="58" r="7"/></g><path d="M20 29L52 58 85 29M20 58H85M20 87L52 58 85 87"/></g>
+<text x="122" y="43" fill="#F6BE66" font-family="Arial,sans-serif" font-size="16" font-weight="700">02 / MODEL</text>
+<text x="122" y="77" fill="#FFF0D7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Train &amp; optimize</text>
+<text x="122" y="108" fill="#DBB4A7" font-family="Arial,sans-serif" font-size="15">Controlled experiments</text>
+<path d="M17 160H258" stroke="#8E363C" stroke-width="2"/><text x="18" y="175" fill="#E8A350" font-family="Arial,sans-serif" font-size="14">XVARNA  /  02</text></g>
+<path d="M596 174h15l-6-6m6 6-6 6" stroke="#F4C269" stroke-width="2" fill="none"/><g transform="translate(611 94)"><rect width="280" height="184" rx="11" fill="#27111A" stroke="#A44444" stroke-width="2"/>
+<g transform="translate(20 30) scale(.73)" fill="none" stroke="#FFCB75" stroke-width="3"><path d="M15 20v87h98M25 92l25-24 23 10 32-48"/><circle cx="50" cy="68" r="6" fill="#EB4C41"/><circle cx="105" cy="30" r="6" fill="#F4BC65"/></g>
+<text x="122" y="43" fill="#F6BE66" font-family="Arial,sans-serif" font-size="16" font-weight="700">03 / EVALUATE</text>
+<text x="122" y="77" fill="#FFF0D7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Test &amp; compare</text>
+<text x="122" y="108" fill="#DBB4A7" font-family="Arial,sans-serif" font-size="15">Reliability &amp; failure</text>
+<path d="M17 160H258" stroke="#8E363C" stroke-width="2"/><text x="18" y="175" fill="#E8A350" font-family="Arial,sans-serif" font-size="14">XVARNA  /  03</text></g>
+<path d="M891 174h15l-6-6m6 6-6 6" stroke="#F4C269" stroke-width="2" fill="none"/><g transform="translate(906 94)"><rect width="280" height="184" rx="11" fill="#27111A" stroke="#A44444" stroke-width="2"/>
+<g transform="translate(20 30) scale(.73)" fill="none" stroke="#FFCB75" stroke-width="3"><path d="M13 25q26-13 48 3 19-16 45-3v78q-24-11-45 3-24-14-48-3ZM61 28v78M22 47q17-7 28 4M73 53q14-10 24-5"/></g>
+<text x="122" y="43" fill="#F6BE66" font-family="Arial,sans-serif" font-size="16" font-weight="700">04 / REPRODUCE</text>
+<text x="122" y="77" fill="#FFF0D7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Document &amp; share</text>
+<text x="122" y="108" fill="#DBB4A7" font-family="Arial,sans-serif" font-size="15">Evidence &amp; software</text>
+<path d="M17 160H258" stroke="#8E363C" stroke-width="2"/><text x="18" y="175" fill="#E8A350" font-family="Arial,sans-serif" font-size="14">XVARNA  /  04</text></g>
+
+</svg>

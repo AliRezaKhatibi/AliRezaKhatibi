@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="222" viewBox="0 0 650 222" role="img" aria-labelledby="title desc"><title id="title">Regression Models - featured project</title><desc id="desc">Linear, polynomial and regularized</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B070B"/><stop offset=".52" stop-color="#180B11"/><stop offset="1" stop-color="#3C0D18"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#F54A3C"/><stop offset=".52" stop-color="#B32630"/><stop offset="1" stop-color="#670D1B"/></linearGradient>
+<linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#FFF1C7"/><stop offset=".24" stop-color="#FFCD76"/><stop offset=".55" stop-color="#D79131"/><stop offset=".8" stop-color="#F9C567"/><stop offset="1" stop-color="#98501B"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFDA80"/><stop offset=".62" stop-color="#FAA83D"/><stop offset="1" stop-color="#B32921"/></radialGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E8AE63" stroke-opacity=".065" fill="none"/></pattern>
+</defs><rect width="650" height="222" rx="18" fill="url(#bg)"/><rect width="650" height="222" rx="18" fill="url(#grid)"/><rect x="3" y="3" width="644" height="216" rx="16" stroke="#A44845" stroke-width="2" fill="none"/>
+<rect x="20" y="24" width="146" height="174" rx="11" fill="#43141D" stroke="#A64142" stroke-width="1.5"/>
+<path d="M21 18h54M21 204h54M179 22v178" stroke="#E9B15C" stroke-width="2"/>
+<g transform="translate(22 29) scale(.91)"><path d="M20 16v123h129M29 123L142 33" stroke="#F3C979" stroke-width="3" fill="none"/><path d="M27 122L143 41" stroke="#E84A42" stroke-width="4"/><circle cx="42" cy="112" r="5.5" fill="#FFD27A"/><circle cx="55" cy="76" r="5.5" fill="#FFD27A"/><circle cx="73" cy="92" r="5.5" fill="#FFD27A"/><circle cx="82" cy="61" r="5.5" fill="#FFD27A"/><circle cx="105" cy="76" r="5.5" fill="#FFD27A"/><circle cx="118" cy="41" r="5.5" fill="#FFD27A"/><circle cx="134" cy="52" r="5.5" fill="#FFD27A"/></g>
+<text x="198" y="50" fill="#F0B959" font-family="Arial,sans-serif" letter-spacing="1.7" font-size="13.5" font-weight="700">STATISTICAL LEARNING</text>
+<text x="198" y="96" fill="#FFF1DC" font-family="Arial,sans-serif" font-size="31" font-weight="700">Regression Models</text>
+<path d="M198 112H592" stroke="#C63E3D" stroke-width="2"/>
+<text x="198" y="141" fill="#E6BDA8" font-family="Arial,sans-serif" font-size="17">Linear, polynomial and regularized</text>
+<rect x="198" y="165" width="310" height="30" rx="6" fill="#48212A" stroke="#903B3E"/>
+<text x="212" y="185" fill="#F6C982" font-family="Arial,sans-serif" font-size="13.5" letter-spacing="1.2" font-weight="700">MACHINE LEARNING</text>
+<text x="603" y="51" fill="#F6C66E" text-anchor="middle" font-family="Georgia,serif" font-size="27">06</text>
+<path d="M592 160h29v29M621 160l-29 29" fill="none" stroke="#F4C06C" stroke-width="3"/>
+</svg>
