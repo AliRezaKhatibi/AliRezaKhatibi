@@ -43,14 +43,17 @@ jobs:
           PROFILE_README_PATH: README.markdown
         run: python scripts/update_profile_stats.py
 
+      - name: Sync the rendered main profile README
+        run: cp README.markdown README.md
+
       - name: Commit updates (if any)
         run: |
-          if git diff --quiet -- README.markdown; then
+          if git diff --quiet -- README.markdown README.md; then
             echo "Nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.markdown
+          git add README.markdown README.md
           git commit -m "docs: refresh public profile data [skip ci]"
           git push

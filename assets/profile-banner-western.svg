@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+<title id="title">AliReza Khatibi — AI research and XVARNA</title><desc id="desc">Cinematic black, crimson and antique-gold profile banner inspired by the XVARNA western visual identity.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B0809"/><stop offset=".53" stop-color="#260A11"/><stop offset="1" stop-color="#480B15"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#FFCA60"/><stop offset=".64" stop-color="#E68F2E"/><stop offset="1" stop-color="#A82A1A"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFF0B7"/><stop offset=".52" stop-color="#F5BA4E"/><stop offset="1" stop-color="#B86920"/></linearGradient></defs>
+<rect width="1120" height="330" rx="18" fill="url(#bg)"/>
+<g opacity=".11" stroke="#F7B948" fill="none"><path d="M0 50H1120M0 105H1120M0 160H1120M0 215H1120M0 270H1120M50 0V330M105 0V330M160 0V330M215 0V330M270 0V330M325 0V330M380 0V330M435 0V330M490 0V330M545 0V330M600 0V330M655 0V330M710 0V330"/></g>
+<rect x="10" y="10" width="1100" height="310" rx="13" fill="none" stroke="#E3A647" stroke-opacity=".85" stroke-width="2"/>
+<path d="M38 52H730M38 280H738" stroke="#B82728" stroke-width="3"/>
+<circle cx="927" cy="138" r="112" fill="url(#halo)"/><circle cx="927" cy="138" r="121" fill="none" stroke="#FAAE44" stroke-width="2" stroke-dasharray="60 9 4 9" opacity=".6"/>
+<path d="M793 230l37-42 22 17 45-59 35 39 36-32 58 76 63-48 31 49Z" fill="#681019" opacity=".8"/>
+<path d="M851 133q28-20 37-54l16-34q32-20 66 0l17 42q20 43 50 43l-9 24q-91 14-174 0Z" fill="#151011" stroke="#F1B44B" stroke-width="3"/>
+<path d="M826 150q103 24 217-1-24 34-109 34-77 0-108-33Z" fill="#090708" stroke="#E39E47" stroke-width="3"/>
+<path d="M874 124q64 20 116-1" fill="none" stroke="#B71D29" stroke-width="7"/>
+<text x="44" y="82" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="2.2" fill="#F5B845">AI RESEARCH  /  DEEP LEARNING  /  MACHINE LEARNING</text>
+<text x="40" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="55" font-weight="700" fill="#FFF2D6">AliReza Khatibi</text>
+<text x="43" y="196" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#F6D9B0">Mathematics · Data Science · Applied AI</text>
+<text x="43" y="238" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#E9A58A">Neural Networks   •   Computer Vision   •   Research Engineering</text>
+<text x="43" y="302" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8" fill="#FFC55F">XVARNA   /   RESEARCH  ·  BUILD  ·  SHARE</text>
+<rect x="802" y="237" width="258" height="58" rx="9" fill="#130A0D" stroke="#E7A949" stroke-width="2"/>
+<text x="931" y="276" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="900" letter-spacing="2" fill="url(#hot)">XVARNA</text>
+</svg>

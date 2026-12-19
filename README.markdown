@@ -1,15 +1,15 @@
-<!-- Active GitHub profile README. Keep the RECENT_REPOS and ALL_REPOS marker pairs for the existing scheduled refresh. -->
+<!-- Main XVARNA profile README. Preserve RECENT_REPOS, ALL_REPOS and VERIFIED_STATS markers for the scheduled refresh. -->
 
 <div align="center">
-  <img src="assets/profile-banner-dl-v2.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
+  <img src="assets/profile-banner-western.svg" width="100%" alt="AliReza Khatibi — deep learning, machine learning and applied AI"/>
   <br/><br/>
-  <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=Followers&labelColor=103E35&color=D9B778&logoColor=F5F0E6"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
-  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-D9B778?style=for-the-badge&logo=linkedin&logoColor=F5F0E6&labelColor=103E35"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/AliRezaKhatibi?style=for-the-badge&logo=github&label=Followers&labelColor=73111C&color=F1B647&logoColor=FFF0D7"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-F1B647?style=for-the-badge&logo=linkedin&logoColor=FFF0D7&labelColor=73111C"/></a>
   <br/>
-  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Website Research studio" src="https://img.shields.io/badge/Website-Research%20studio-D9B778?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6&labelColor=103E35"/></a>
-  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-D9B778?style=for-the-badge&logo=gmail&logoColor=F5F0E6&labelColor=103E35"/></a>
+  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Website Research studio" src="https://img.shields.io/badge/Website-Research%20studio-F1B647?style=for-the-badge&logo=googlechrome&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-F1B647?style=for-the-badge&logo=gmail&logoColor=FFF0D7&labelColor=73111C"/></a>
 </div>
 
 ---
@@ -25,7 +25,7 @@ I'm **AliReza Khatibi**, a mathematics and data science researcher focused on de
 ## XVARNA · Research & Innovation
 
 <div align="center">
-  <img src="assets/xvarna-logo-animated.webp" alt="XVARNA animated logo with transparent background" width="52%"/>
+  <img src="assets/xvarna-outlaw-emblem.svg" alt="XVARNA animated logo with transparent background" width="70%"/>
   <br/>
   <b>eXcellence in Vision, Artificial Intelligence, Research, Neural Networks &amp; Advancement</b>
   <br/>
@@ -75,26 +75,26 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## Technology stack
 
 <div align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-103E35?style=flat-square&logo=python&logoColor=F5F0E6"/>
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-103E35?style=flat-square&logo=pytorch&logoColor=F5F0E6"/>
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-103E35?style=flat-square&logo=tensorflow&logoColor=F5F0E6"/>
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-103E35?style=flat-square&logo=numpy&logoColor=F5F0E6"/>
-  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-103E35?style=flat-square&logo=scipy&logoColor=F5F0E6"/>
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-103E35?style=flat-square&logo=pandas&logoColor=F5F0E6"/>
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-103E35?style=flat-square&logo=scikitlearn&logoColor=F5F0E6"/>
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-103E35?style=flat-square&logo=jupyter&logoColor=F5F0E6"/>
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-103E35?style=flat-square&logo=opencv&logoColor=F5F0E6"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-103E35?style=flat-square&logo=git&logoColor=F5F0E6"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-73111C?style=flat-square&logo=python&logoColor=FFF0D7"/>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-73111C?style=flat-square&logo=pytorch&logoColor=FFF0D7"/>
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-73111C?style=flat-square&logo=tensorflow&logoColor=FFF0D7"/>
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-73111C?style=flat-square&logo=numpy&logoColor=FFF0D7"/>
+  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-73111C?style=flat-square&logo=scipy&logoColor=FFF0D7"/>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-73111C?style=flat-square&logo=pandas&logoColor=FFF0D7"/>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-73111C?style=flat-square&logo=scikitlearn&logoColor=FFF0D7"/>
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-73111C?style=flat-square&logo=jupyter&logoColor=FFF0D7"/>
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-73111C?style=flat-square&logo=opencv&logoColor=FFF0D7"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-73111C?style=flat-square&logo=git&logoColor=FFF0D7"/>
 </div>
 
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A&cache_seconds=21600&v=20261218"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=F5F0E6&title_color=103E35&text_color=31564B&icon_color=B18A43&border_color=D7C49A"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29&cache_seconds=21600&v=20261218"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29"/></a>
   <br/><br/>
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
-  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-D9B778?style=for-the-badge&logo=github&logoColor=F5F0E6&labelColor=103E35"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="GitHub Achievements" src="https://img.shields.io/badge/GitHub-Achievements-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
@@ -164,8 +164,8 @@ _Based on the latest public repository push timestamps; updated automatically._
 If you are interested in deep learning, machine learning, reproducible AI research or educational projects, feel free to explore the repositories and share constructive feedback.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-D9B778?style=for-the-badge&logo=linkedin&logoColor=F5F0E6&labelColor=103E35"/></a>
-  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-D9B778?style=for-the-badge&logo=gmail&logoColor=F5F0E6&labelColor=103E35"/></a>
+  <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-F1B647?style=for-the-badge&logo=linkedin&logoColor=FFF0D7&labelColor=73111C"/></a>
+  <a href="mailto:alireza12arkero@gmail.com"><img alt="Email Contact" src="https://img.shields.io/badge/Email-Contact-F1B647?style=for-the-badge&logo=gmail&logoColor=FFF0D7&labelColor=73111C"/></a>
   <br/><br/>
   <sub>Curiosity · Mathematical rigor · Reproducible research</sub>
 </div>

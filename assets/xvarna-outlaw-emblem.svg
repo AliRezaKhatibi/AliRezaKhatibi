@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="460" viewBox="0 0 1080 460" role="img" aria-labelledby="title desc">
+<title id="title">XVARNA — Western inspired research and innovation identity</title><desc id="desc">The XVARNA wordmark in antique gold and scarlet beneath a black cowboy hat and a blazing amber frontier sun.</desc>
+<defs>
+<linearGradient id="lbg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080607"/><stop offset=".62" stop-color="#24090E"/><stop offset="1" stop-color="#10090A"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#FFD166"/><stop offset=".60" stop-color="#F5A524"/><stop offset="1" stop-color="#C13C17"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#FFF1C0"/><stop offset=".24" stop-color="#FFC85B"/><stop offset=".57" stop-color="#D98522"/><stop offset=".80" stop-color="#FFC55D"/><stop offset="1" stop-color="#8D4518"/></linearGradient>
+<linearGradient id="scarlet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#EE321E"/><stop offset=".6" stop-color="#99121E"/><stop offset="1" stop-color="#580910"/></linearGradient>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#503031"/><stop offset=".48" stop-color="#080808"/><stop offset="1" stop-color="#6A2528"/></linearGradient>
+</defs>
+<rect width="1080" height="460" rx="22" fill="url(#lbg)"/>
+<path d="M30 30H1050V430H30Z" fill="none" stroke="#E8A33D" stroke-width="2" opacity=".8"/>
+<path d="M52 56H1028M52 403H1028" stroke="#A22529" stroke-width="2"/>
+<circle cx="540" cy="173" r="143" fill="url(#sun)" opacity=".98"/>
+<circle cx="540" cy="173" r="154" fill="none" stroke="#E39C34" stroke-width="3" stroke-dasharray="155 9 10 7" opacity=".48"/>
+<path d="M361 249l47-49 14 10 38-41 20 21 24-17 42 73 66-45 21 19 39-48 61 77Z" fill="#6F1418" opacity=".7"/>
+<path d="M405 168q42-13 65-42l26-63q44-30 98-7l29 72q23 35 65 38l-8 29q-90 21-146 20-78-2-122-19z" fill="url(#leather)" stroke="#EDB45B" stroke-width="4"/>
+<path d="M367 189q174 38 344-7c-18 50-83 58-178 55-95-4-150-10-166-48Z" fill="#090708" stroke="#E1A04E" stroke-width="4"/>
+<path d="M458 163q85 31 173 1" fill="none" stroke="#C83B2D" stroke-width="10"/><path d="M457 163q86 25 174 1" fill="none" stroke="#FFC766" stroke-width="3" stroke-dasharray="12 7"/>
+<path d="M97 286q210-74 410 15T971 282" fill="none" stroke="#D31A23" stroke-width="10" opacity=".6"/>
+<text x="542" y="340" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="900" textLength="920" lengthAdjust="spacingAndGlyphs" fill="#190506" stroke="#050304" stroke-width="12" paint-order="stroke">XVARNA</text>
+<text x="540" y="334" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="900" textLength="920" lengthAdjust="spacingAndGlyphs" fill="url(#gold)" stroke="#5B1710" stroke-width="2.5" paint-order="stroke">XVARNA</text>
+<path d="M290 359H463M617 359H790" stroke="#F0B44E" stroke-width="2"/>
+<path d="M540 342l7 14 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Z" fill="#F4B642" stroke="#6D1419" stroke-width="1.5"/>
+<text x="540" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3.2" fill="#F6D6A0">RESEARCH  ·  ENGINEERING  ·  EDUCATION</text>
+</svg>
