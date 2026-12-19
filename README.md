@@ -90,7 +90,7 @@ The goal is to produce evidence that is not only numerically convincing but also
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29&cache_seconds=21600&v=20261218"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img width="49%" alt="Public GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29&cache_seconds=21600&v=20261219"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img width="42%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=16090E&title_color=F1B647&text_color=FFF0D7&icon_color=EC4B37&border_color=A72A29"/></a>
   <br/><br/>
   <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub Contribution activity" src="https://img.shields.io/badge/GitHub-Contribution%20activity-F1B647?style=for-the-badge&logo=github&logoColor=FFF0D7&labelColor=73111C"/></a>
@@ -98,9 +98,9 @@ The goal is to produce evidence that is not only numerically convincing but also
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-18 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-19 (UTC)</b><br/>
 <b>20</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>3</b> public issues · <b>25</b> public repositories (including forks)
-<br/><b>568</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<br/><b>569</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>The live card and its rank are calculated by GitHub Readme Stats and may lag due to caching. The verified activity summary is refreshed from GitHub's API. Public contribution counts and widget counts can differ in scope. Language charts reflect repository content, not proficiency.</sub>
@@ -123,11 +123,11 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 25 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-17 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-19 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-17 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-19 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-13 |
 | [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Python | Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments. | 2026-12-09 |
 | [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-12-09 |
