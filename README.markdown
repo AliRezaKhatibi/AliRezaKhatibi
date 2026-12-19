@@ -25,7 +25,7 @@ I'm **AliReza Khatibi**, a mathematics and data science researcher focused on de
 ## XVARNA · Research & Innovation
 
 <div align="center">
-  <img src="assets/xvarna-outlaw-emblem.svg" alt="XVARNA animated logo with transparent background" width="70%"/>
+  <img src="assets/xvarna-outlaw-emblem.svg" alt="XVARNA western emblem in crimson, black and antique gold" width="70%"/>
   <br/>
   <b>eXcellence in Vision, Artificial Intelligence, Research, Neural Networks &amp; Advancement</b>
   <br/>
