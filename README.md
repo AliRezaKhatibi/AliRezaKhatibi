@@ -83,12 +83,12 @@ A convincing result needs more than a single accuracy metric: examine data prove
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261219"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261220"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-19 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-20 (UTC)</b><br/>
 <b>20</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>3</b> public issues · <b>25</b> public repositories (including forks)
 <br/><b>571</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
