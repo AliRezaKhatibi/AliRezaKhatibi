@@ -83,14 +83,14 @@ A convincing result needs more than a single accuracy metric: examine data prove
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261220"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261221"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-20 (UTC)</b><br/>
-<b>20</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>3</b> public issues · <b>25</b> public repositories (including forks)
-<br/><b>571</b> commit contributions · <b>19</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<p align="center"><b>Verified public activity · 2026-12-21 (UTC)</b><br/>
+<b>21</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>3</b> public issues · <b>26</b> public repositories (including forks)
+<br/><b>575</b> commit contributions · <b>20</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>Public activity values are verified separately. Third-party live GitHub statistics may lag or occasionally fail to render; language distribution reflects repository files rather than skill level.</sub>
@@ -100,24 +100,25 @@ A convincing result needs more than a single accuracy metric: examine data prove
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases)** · `2026-12-20` · Official Windows releases of APS Label Studio by XVARNA.
 - **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-13` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
 - **[DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute)** · `2026-12-09` · Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments.
 - **[DeepForge](https://github.com/AliRezaKhatibi/DeepForge)** · `2026-12-09` · An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface.
 - **[openai-agents-python](https://github.com/AliRezaKhatibi/openai-agents-python)** · `2026-12-07` · A lightweight, powerful framework for multi-agent workflows
-- **[Gradient-Descent-Algorithms](https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms)** · `2026-12-07` · Investigating the performance of gradient descent algorithms in reaching the minimum of a function
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
 
 <!-- ALL_REPOS:START -->
 <details>
-<summary><b>View all 25 public repositories</b> (including forks and archived projects)</summary>
+<summary><b>View all 26 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-19 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-20 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-19 |
+| [APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | — | Official Windows releases of APS Label Studio by XVARNA. | 2026-12-20 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-20 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-13 |
 | [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Python | Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments. | 2026-12-09 |
 | [DeepForge](https://github.com/AliRezaKhatibi/DeepForge) | Python | An open-source deep learning research toolkit featuring dataset inspection, leakage detection, model analysis, training diagnostics, evaluation metrics, and a graphical desktop interface. | 2026-12-09 |
