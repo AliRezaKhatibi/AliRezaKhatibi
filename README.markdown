@@ -149,6 +149,8 @@ _Based on the latest public repository push timestamps; updated automatically._
 <!-- ALL_REPOS:END -->
 
 ## Connect & collaborate
+## Connect & collaborate
+
 
 Research collaborations, reproducible projects and constructive technical feedback are welcome. Review my public repositories or reach out through the links below.
 
