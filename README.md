@@ -11,11 +11,10 @@
   <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
   <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/CONTACT-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
 </div>
-##...
 
 ## About me
 
-I'm **AliReza Khatibi**, a mathematics and data science researcher developing and evaluating deep learning and machine learning approaches with a focus on **computer vision, mathematical modeling, optimization and reproducible AI**.
+I'm **AliReza Khatibi**, an applied mathematics and data science researcher developing and evaluating deep learning and machine learning approaches with a focus on **computer vision, mathematical modeling, optimization and reproducible AI**.
 
 I connect mathematical ideas to carefully controlled experiments and practical research software. My priorities are rigorous evaluation, transparent reporting, diagnostic analyses and reusable implementations.
 
@@ -44,7 +43,27 @@ The original gold-and-blue XVARNA identity remains unchanged. This redesign intr
 
 ## Featured research & projects
 
-Select a project to explore its repository.
+Explore my public research, open-source tools, educational resources and software releases.
+
+### Current initiatives
+
+| Project | Research and engineering focus |
+| :-- | :-- |
+| [**XVARNA-Offload**](https://github.com/AliRezaKhatibi/XVARNA-Offload) | Local-first AI agent execution and measurable cloud-context savings |
+| [**XVARNA-Network-Guardian**](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian) | Defensive network telemetry, anomaly detection and reproducible ML evaluation |
+| [**DeepForge**](https://github.com/AliRezaKhatibi/DeepForge) | Dataset quality, leakage detection and training diagnostics |
+| [**DeepForge-Compute**](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Computational infrastructure for reproducible AI experiments |
+| [**APS Label Studio**](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | Windows software release hub for dataset annotation workflows |
+| [**Motion Arena**](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | Camera-powered Android exergaming release hub |
+
+### Mathematics and AI education
+
+- [Mathematical Foundations of Deep Learning](https://github.com/AliRezaKhatibi/Mathematical-Foundations-of-Deep-Learning) — mathematical foundations and learning resources.
+- [Understanding Deep Learning with PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) — theory, notebooks and practical implementations.
+- [DataScienceAtlas](https://github.com/AliRezaKhatibi/DataScienceAtlas) — an illustrated data science knowledge base.
+- [Graph Mining Pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) — graph analysis, embeddings and community detection.
+
+### Selected foundational projects
 
 <table><tbody><tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/xvarna-2026-project-deepforge.svg" width="100%" alt="DeepForge - Dataset quality and training diagnostics"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/xvarna-2026-project-optimization.svg" width="100%" alt="Gradient Descent - GD, Momentum, Adam and convergence"/></a></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/xvarna-2026-project-neural.svg" width="100%" alt="Neural Networks - Building networks from first principles"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/xvarna-2026-project-functions.svg" width="100%" alt="Mathematical Functions - Activations, losses and gradients"/></a></td></tr>
@@ -63,7 +82,7 @@ A convincing result needs more than a single accuracy metric: examine data prove
 | :-- | :-- |
 | **Deep learning** | Network architectures, training dynamics, transfer learning, computer vision and inference |
 | **Machine learning & optimization** | Gradient methods, loss functions, feature engineering, numerical evaluation and ablation studies |
-| **Mathematics & data science** | Mathematical modeling, statistical analysis, spectral methods and interpretable experimentation |
+| **Mathematics & data science** | Mathematical modeling, statistical analysis, spectral methods, graph-based learning, Fourier analysis and interpretable experimentation |
 | **Research engineering** | Experiment tracking, dataset validation, diagnostic software, scientific documentation and reproducibility |
 
 ## Technology stack
