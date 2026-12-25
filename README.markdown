@@ -84,14 +84,14 @@ A convincing result needs more than a single accuracy metric: examine data prove
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261224"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261225"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-24 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-25 (UTC)</b><br/>
 <b>23</b> stars on owned non-fork public repositories · <b>128</b> public pull requests · <b>12</b> public issues · <b>28</b> public repositories (including forks)
-<br/><b>583</b> commit contributions · <b>22</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<br/><b>584</b> commit contributions · <b>22</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>Public activity values are verified separately. Third-party live GitHub statistics may lag or occasionally fail to render; language distribution reflects repository files rather than skill level.</sub>
@@ -114,13 +114,13 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 28 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-23 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-24 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-24 |
 | [XVARNA-Network-Guardian](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian) | Python | Observe-first, on-premises network and Linux endpoint security research platform built around Warden telemetry, responsible ML and reproducible evaluation. | 2026-12-23 |
 | [XVARNA-Offload](https://github.com/AliRezaKhatibi/XVARNA-Offload) | Python | Local-first task execution for cloud AI agents. Run bounded tools on your own hardware, return compact evidence, and measure real cloud-context savings. | 2026-12-23 |
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-23 |
 | [APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | — | Official Windows releases of APS Label Studio by XVARNA. | 2026-12-20 |
 | [Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) | HTML | A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments. | 2026-12-13 |
 | [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Python | Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments. | 2026-12-09 |
