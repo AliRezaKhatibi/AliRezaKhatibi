@@ -12,13 +12,74 @@
   <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/CONTACT-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
 </div>
 
+<h2 align="center">Applied Mathematics · Data Science · AI Research</h2>
+<p align="center"><b>From mathematical foundations to reproducible experiments and practical AI systems.</b></p>
+<p align="center"><a href="#research-directions">Research</a> · <a href="#featured-projects">Projects</a> · <a href="#learning--open-knowledge">Education</a> · <a href="#github-insights">Activity</a> · <a href="#connect--collaborate">Contact</a></p>
+
 ## About me
 
-I'm **AliReza Khatibi**, an applied mathematics and data science researcher developing and evaluating deep learning and machine learning approaches with a focus on **computer vision, mathematical modeling, optimization and reproducible AI**.
+I'm **AliReza Khatibi**, an applied mathematics and data science researcher working at the intersection of mathematical modeling, deep learning and research engineering. My work connects theoretical ideas with controlled experiments and practical software.
 
-I connect mathematical ideas to carefully controlled experiments and practical research software. My priorities are rigorous evaluation, transparent reporting, diagnostic analyses and reusable implementations.
+## Research directions
 
-<p align="center"><img src="assets/xvarna-2026-focus.svg" width="100%" alt="Mathematical theory, reliable experiments and research engineering"/></p>
+- **Mathematical AI:** spectral methods, Fourier analysis, graph learning and numerical optimization.
+- **Reliable deep learning:** data quality, generalization, training dynamics, ablation studies and reproducibility.
+- **Computer vision:** image understanding, annotation workflows and efficient inference.
+- **AI systems:** local-first execution, computational infrastructure and defensive network analytics.
+
+## Featured projects
+
+Selected public initiatives, research tools and software release hubs. Repository activity badges are live indicators, not claims of production readiness.
+
+### [XVARNA-Offload](https://github.com/AliRezaKhatibi/XVARNA-Offload)
+**Local-first AI infrastructure** · Move bounded agent tasks to local hardware and evaluate cloud-context savings.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/XVARNA-Offload?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/XVARNA-Offload/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/XVARNA-Offload?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/XVARNA-Offload/commits)
+
+### [XVARNA-Network-Guardian](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian)
+**Defensive AI research** · Network telemetry, anomaly detection and reproducible evaluation.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/XVARNA-Network-Guardian?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/XVARNA-Network-Guardian?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian/commits)
+
+### [DeepForge](https://github.com/AliRezaKhatibi/DeepForge)
+**Reliable machine learning** · Dataset inspection, leakage detection and training diagnostics.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/DeepForge?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/DeepForge/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/DeepForge?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/DeepForge/commits)
+
+### [DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute)
+**Research infrastructure** · Computational workflows and experiment orchestration.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/DeepForge-Compute?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/DeepForge-Compute/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/DeepForge-Compute?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/DeepForge-Compute/commits)
+
+### [APS-Label-Studio](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases)
+**Computer vision software** · Windows release hub for dataset annotation.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/APS-Label-Studio-Releases?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/APS-Label-Studio-Releases?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases/commits)
+
+### [Motion-Arena](https://github.com/AliRezaKhatibi/Motion-Arena-Releases)
+**Applied computer vision** · Android camera-powered exergaming release hub.
+
+[![Repository](https://img.shields.io/github/stars/AliRezaKhatibi/Motion-Arena-Releases?style=flat-square&label=Stars&color=F0B85A&labelColor=220C11)](https://github.com/AliRezaKhatibi/Motion-Arena-Releases/stargazers) [![Last commit](https://img.shields.io/github/last-commit/AliRezaKhatibi/Motion-Arena-Releases?style=flat-square&color=A82430&labelColor=220C11)](https://github.com/AliRezaKhatibi/Motion-Arena-Releases/commits)
+
+## Learning & open knowledge
+
+- [Understanding Deep Learning with PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) — theory, notebooks and implementations.
+- [Mathematical Foundations of Deep Learning](https://github.com/AliRezaKhatibi/Mathematical-Foundations-of-Deep-Learning) — mathematical learning resources.
+- [DataScienceAtlas](https://github.com/AliRezaKhatibi/DataScienceAtlas) — illustrated data science knowledge base.
+- [Graph Mining Pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) — graph analysis and community detection.
+
+<details>
+<summary><b>Explore foundational project artwork and repositories</b></summary>
+
+<table><tbody><tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/xvarna-2026-project-deepforge.svg" width="100%" alt="DeepForge - Dataset quality and training diagnostics"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/xvarna-2026-project-optimization.svg" width="100%" alt="Gradient Descent - GD, Momentum, Adam and convergence"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/xvarna-2026-project-neural.svg" width="100%" alt="Neural Networks - Building networks from first principles"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/xvarna-2026-project-functions.svg" width="100%" alt="Mathematical Functions - Activations, losses and gradients"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/titanic-survival-prediction"><img src="assets/xvarna-2026-project-titanic.svg" width="100%" alt="Titanic Prediction - Classification and feature engineering"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Regression-Models"><img src="assets/xvarna-2026-project-regression.svg" width="100%" alt="Regression Models - Linear, polynomial and regularized"/></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/GREEN-Pro"><img src="assets/xvarna-2026-project-green.svg" width="100%" alt="GREEN Pro - CSV analysis, validation and reporting"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier"><img src="assets/xvarna-2026-project-cnn.svg" width="100%" alt="15-Class CNN Classifier - Image classification and evaluation"/></a></td></tr></tbody></table>
+
+<p align="center"><a href="https://github.com/AliRezaKhatibi?tab=repositories"><b>Explore the complete repository portfolio →</b></a></p>
+
+
+</details>
 
 ## XVARNA · Research & Innovation
 
@@ -40,37 +101,6 @@ The original gold-and-blue XVARNA identity remains unchanged. This redesign intr
 [Original logo](assets/xvarna-logo.png) · [Original animated logo](assets/xvarna-logo-animated.webp) · [Original brand banner](assets/xvarna-brand-banner.png)
 
 </details>
-
-## Featured research & projects
-
-Explore my public research, open-source tools, educational resources and software releases.
-
-### Current initiatives
-
-| Project | Research and engineering focus |
-| :-- | :-- |
-| [**XVARNA-Offload**](https://github.com/AliRezaKhatibi/XVARNA-Offload) | Local-first AI agent execution and measurable cloud-context savings |
-| [**XVARNA-Network-Guardian**](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian) | Defensive network telemetry, anomaly detection and reproducible ML evaluation |
-| [**DeepForge**](https://github.com/AliRezaKhatibi/DeepForge) | Dataset quality, leakage detection and training diagnostics |
-| [**DeepForge-Compute**](https://github.com/AliRezaKhatibi/DeepForge-Compute) | Computational infrastructure for reproducible AI experiments |
-| [**APS Label Studio**](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | Windows software release hub for dataset annotation workflows |
-| [**Motion Arena**](https://github.com/AliRezaKhatibi/Motion-Arena-Releases) | Camera-powered Android exergaming release hub |
-
-### Mathematics and AI education
-
-- [Mathematical Foundations of Deep Learning](https://github.com/AliRezaKhatibi/Mathematical-Foundations-of-Deep-Learning) — mathematical foundations and learning resources.
-- [Understanding Deep Learning with PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch) — theory, notebooks and practical implementations.
-- [DataScienceAtlas](https://github.com/AliRezaKhatibi/DataScienceAtlas) — an illustrated data science knowledge base.
-- [Graph Mining Pipeline](https://github.com/AliRezaKhatibi/graph-mining-pipeline) — graph analysis, embeddings and community detection.
-
-### Selected foundational projects
-
-<table><tbody><tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/DeepForge"><img src="assets/xvarna-2026-project-deepforge.svg" width="100%" alt="DeepForge - Dataset quality and training diagnostics"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Gradient-Descent-Algorithms"><img src="assets/xvarna-2026-project-optimization.svg" width="100%" alt="Gradient Descent - GD, Momentum, Adam and convergence"/></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Neural-networks-from-scratch"><img src="assets/xvarna-2026-project-neural.svg" width="100%" alt="Neural Networks - Building networks from first principles"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks"><img src="assets/xvarna-2026-project-functions.svg" width="100%" alt="Mathematical Functions - Activations, losses and gradients"/></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/titanic-survival-prediction"><img src="assets/xvarna-2026-project-titanic.svg" width="100%" alt="Titanic Prediction - Classification and feature engineering"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/Regression-Models"><img src="assets/xvarna-2026-project-regression.svg" width="100%" alt="Regression Models - Linear, polynomial and regularized"/></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/GREEN-Pro"><img src="assets/xvarna-2026-project-green.svg" width="100%" alt="GREEN Pro - CSV analysis, validation and reporting"/></a></td><td width="50%" valign="top"><a href="https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier"><img src="assets/xvarna-2026-project-cnn.svg" width="100%" alt="15-Class CNN Classifier - Image classification and evaluation"/></a></td></tr></tbody></table>
-
-<p align="center"><a href="https://github.com/AliRezaKhatibi?tab=repositories"><b>Explore the complete repository portfolio →</b></a></p>
 
 ## Research methodology
 
