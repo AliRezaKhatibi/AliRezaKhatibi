@@ -8,7 +8,7 @@
   <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="Achievements" src="https://img.shields.io/badge/ACHIEVEMENTS-A82430?style=for-the-badge&logo=github&logoColor=FFE0AA&labelColor=220C11"/></a>
   <br/>
   <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-A82430?style=for-the-badge&logo=linkedin&logoColor=FFE0AA&labelColor=220C11"/></a>
-  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="https://xvarna.ir/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
   <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/CONTACT-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
 </div>
 ##...
