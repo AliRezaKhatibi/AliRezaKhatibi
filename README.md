@@ -8,7 +8,7 @@
   <a href="https://github.com/AliRezaKhatibi?tab=achievements"><img alt="Achievements" src="https://img.shields.io/badge/ACHIEVEMENTS-A82430?style=for-the-badge&logo=github&logoColor=FFE0AA&labelColor=220C11"/></a>
   <br/>
   <a href="https://www.linkedin.com/in/alireza-khatibi-17b21b3a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-A82430?style=for-the-badge&logo=linkedin&logoColor=FFE0AA&labelColor=220C11"/></a>
-  <a href="https://ai-research-studio.khatibialireza2000.chatgpt.site/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
+  <a href="https://xvarna.ir/"><img alt="Research Studio" src="https://img.shields.io/badge/RESEARCH%20STUDIO-A82430?style=for-the-badge&logo=googlechrome&logoColor=FFE0AA&labelColor=220C11"/></a>
   <a href="mailto:alireza12arkero@gmail.com"><img alt="Email contact" src="https://img.shields.io/badge/CONTACT-A82430?style=for-the-badge&logo=gmail&logoColor=FFE0AA&labelColor=220C11"/></a>
 </div>
 ##...
@@ -84,14 +84,14 @@ A convincing result needs more than a single accuracy metric: examine data prove
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261229"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261230"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-29 (UTC)</b><br/>
+<p align="center"><b>Verified public activity · 2026-12-30 (UTC)</b><br/>
 <b>23</b> stars on owned non-fork public repositories · <b>129</b> public pull requests · <b>12</b> public issues · <b>28</b> public repositories (including forks)
-<br/><b>571</b> commit contributions · <b>22</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<br/><b>572</b> commit contributions · <b>22</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>Public activity values are verified separately. Third-party live GitHub statistics may lag or occasionally fail to render; language distribution reflects repository files rather than skill level.</sub>
@@ -114,11 +114,11 @@ _Based on the latest public repository push timestamps; updated automatically._
 <details>
 <summary><b>View all 28 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-28 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2026-12-29 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-28 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-29 |
 | [XVARNA-Network-Guardian](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian) | Python | Observe-first, on-premises network and Linux endpoint security research platform built around Warden telemetry, responsible ML and reproducible evaluation. | 2026-12-25 |
 | [XVARNA-Offload](https://github.com/AliRezaKhatibi/XVARNA-Offload) | Python | Local-first task execution for cloud AI agents. Run bounded tools on your own hardware, return compact evidence, and measure real cloud-context savings. | 2026-12-23 |
 | [APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | — | Official Windows releases of APS Label Studio by XVARNA. | 2026-12-20 |
