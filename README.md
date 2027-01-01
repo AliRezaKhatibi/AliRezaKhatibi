@@ -84,14 +84,14 @@ A convincing result needs more than a single accuracy metric: examine data prove
 ## GitHub insights
 
 <div align="center">
-  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20261231"/></a>
+  <a href="https://github.com/AliRezaKhatibi"><img alt="GitHub public activity" width="52%" src="https://github-readme-stats.vercel.app/api?username=AliRezaKhatibi&show_icons=true&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C&cache_seconds=21600&v=20270101"/></a>
   <a href="https://github.com/AliRezaKhatibi?tab=repositories"><img alt="Top repository languages" width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRezaKhatibi&layout=compact&langs_count=6&bg_color=11090E&title_color=F3BC63&text_color=F5E0C9&icon_color=E9483C&border_color=9B343C"/></a>
 </div>
 
 <!-- VERIFIED_STATS:START -->
-<p align="center"><b>Verified public activity · 2026-12-31 (UTC)</b><br/>
-<b>23</b> stars on owned non-fork public repositories · <b>129</b> public pull requests · <b>12</b> public issues · <b>28</b> public repositories (including forks)
-<br/><b>572</b> commit contributions · <b>22</b> repositories with commit contributions (last 365 days; public profile scope)</p>
+<p align="center"><b>Verified public activity · 2027-01-01 (UTC)</b><br/>
+<b>23</b> stars on owned non-fork public repositories · <b>129</b> public pull requests · <b>12</b> public issues · <b>29</b> public repositories (including forks)
+<br/><b>579</b> commit contributions · <b>23</b> repositories with commit contributions (last 365 days; public profile scope)</p>
 <!-- VERIFIED_STATS:END -->
 
 <sub>Public activity values are verified separately. Third-party live GitHub statistics may lag or occasionally fail to render; language distribution reflects repository files rather than skill level.</sub>
@@ -101,24 +101,25 @@ A convincing result needs more than a single accuracy metric: examine data prove
 <!-- RECENT_REPOS:START -->
 _Based on the latest public repository push timestamps; updated automatically._
 
+- **[XVARNA-Android-Apps](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps)** · `2027-01-01` · Official XVARNA Android app downloads — APK releases, versions and direct download links.
 - **[XVARNA-Network-Guardian](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian)** · `2026-12-25` · Observe-first, on-premises network and Linux endpoint security research platform built around Warden telemetry, responsible ML and reproducible evaluation.
 - **[XVARNA-Offload](https://github.com/AliRezaKhatibi/XVARNA-Offload)** · `2026-12-23` · Local-first task execution for cloud AI agents. Run bounded tools on your own hardware, return compact evidence, and measure real cloud-context savings.
 - **[APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases)** · `2026-12-20` · Official Windows releases of APS Label Studio by XVARNA.
 - **[Understanding-Deep-Learning-with-PyTorch](https://github.com/AliRezaKhatibi/Understanding-Deep-Learning-with-PyTorch)** · `2026-12-13` · A comprehensive deep learning course inspired by Simon J. D. Prince's Understanding Deep Learning, featuring mathematical foundations, PyTorch implementations, interactive notebooks, visual explanations, practical projects, and research experiments.
-- **[DeepForge-Compute](https://github.com/AliRezaKhatibi/DeepForge-Compute)** · `2026-12-09` · Unified computational infrastructure for reproducible AI research, GPU orchestration, and automated experiments.
 <!-- RECENT_REPOS:END -->
 
 ## Complete repository directory
 
 <!-- ALL_REPOS:START -->
 <details>
-<summary><b>View all 28 public repositories</b> (including forks and archived projects)</summary>
+<summary><b>View all 29 public repositories</b> (including forks and archived projects)</summary>
 
-<sub>Latest repository push: 2026-12-30 · Ordered by last push · Public repositories only</sub>
+<sub>Latest repository push: 2027-01-01 · Ordered by last push · Public repositories only</sub>
 
 | Repository | Language | Description | Last push |
 |:--|:--|:--|:--|
-| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-30 |
+| [XVARNA-Android-Apps](https://github.com/AliRezaKhatibi/XVARNA-Android-Apps) | — | Official XVARNA Android app downloads — APK releases, versions and direct download links. | 2027-01-01 |
+| [AliRezaKhatibi](https://github.com/AliRezaKhatibi/AliRezaKhatibi) | Python | No description yet | 2026-12-31 |
 | [XVARNA-Network-Guardian](https://github.com/AliRezaKhatibi/XVARNA-Network-Guardian) | Python | Observe-first, on-premises network and Linux endpoint security research platform built around Warden telemetry, responsible ML and reproducible evaluation. | 2026-12-25 |
 | [XVARNA-Offload](https://github.com/AliRezaKhatibi/XVARNA-Offload) | Python | Local-first task execution for cloud AI agents. Run bounded tools on your own hardware, return compact evidence, and measure real cloud-context savings. | 2026-12-23 |
 | [APS-Label-Studio-Releases](https://github.com/AliRezaKhatibi/APS-Label-Studio-Releases) | — | Official Windows releases of APS Label Studio by XVARNA. | 2026-12-20 |
